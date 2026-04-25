@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-primary: #76A68F; /* Fresh Nursery Green */
+  --color-secondary: #E9B2BC; /* Soft Blossom Pink */
+  --color-brand-bg: #F8F9FA; /* Light Gray / Off-white */
+  --color-surface: #F2F4F7; /* Secondary Light Gray */
+  --color-ink: #2D3436;     /* Deep Slate */
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-bg text-ink antialiased;
+  }
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-primary: #76A68F; /* Fresh Nursery Green */
+  --color-secondary: #E9B2BC; /* Soft Blossom Pink */
+  --color-brand-bg: #F8F9FA; /* Light Gray / Off-white */
+  --color-surface: #F2F4F7; /* Secondary Light Gray */
+  --color-ink: #2D3436;     /* Deep Slate */
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-bg text-ink antialiased;
+  }
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-primary: #76A68F; /* Fresh Nursery Green */
+  --color-secondary: #E9B2BC; /* Soft Blossom Pink */
+  --color-brand-bg: #F8F9FA; /* Light Gray / Off-white */
+  --color-surface: #F2F4F7; /* Secondary Light Gray */
+  --color-ink: #2D3436;     /* Deep Slate */
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-bg text-ink antialiased;
+  }
+}
